@@ -1,6 +1,6 @@
 # 🛡️ Infrastructure Security, IDS Monitoring & Host Forensics Lab
 
-**Course Capstone (SEC290)** | **Environment:** Virtualized Test Lab (Windows VM, Linux IDS/OWASP BWA)  
+| **Environment:** Virtualized Test Lab (Windows VM, Linux IDS/OWASP BWA)  
 **Tools:** Nmap (`smb-vuln-ms08-067`), Wireshark, Snort IDS, Process Hacker, Linux Routing (`ip` / `route`)
 
 ---
